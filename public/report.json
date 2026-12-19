@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T10:44:38.030171+00:00",
+  "generated_at": "2026-12-19T15:53:22.698862+00:00",
   "policy": {
     "excluded_countries": [
       "RU"
@@ -16,16 +16,16 @@
   },
   "sources": {
     "aetris_mobile_whitelist": {
-      "fetched": 81,
-      "accepted": 78
+      "fetched": 57,
+      "accepted": 56
     },
     "igareck_mobile_whitelist": {
-      "fetched": 47,
-      "accepted": 47
+      "fetched": 57,
+      "accepted": 57
     },
     "igareck_cidr_whitelist": {
-      "fetched": 63,
-      "accepted": 63
+      "fetched": 76,
+      "accepted": 76
     },
     "igareck_sni_whitelist": {
       "fetched": 0,
@@ -36,31 +36,31 @@
       "accepted": 20
     },
     "igareck_mobile_regular": {
-      "fetched": 35,
-      "accepted": 35
+      "fetched": 30,
+      "accepted": 29
     },
     "aviamasters_ru": {
-      "fetched": 82,
-      "accepted": 76
+      "fetched": 63,
+      "accepted": 63
     }
   },
-  "excluded_ru": 228,
-  "candidates": 91,
-  "published": 21,
+  "excluded_ru": 229,
+  "candidates": 72,
+  "published": 23,
   "nodes": [
     {
       "source": "aetris_mobile_whitelist",
-      "node_id": "71a3e9c4642b",
-      "host": "172.99.190.240",
+      "node_id": "edc8a0bd8da5",
+      "host": "38.114.120.35",
       "port": 52014,
       "security": "reality",
       "transport": "tcp",
       "original_name": "🇬🇧 AetrisVPN",
       "country": "GB",
-      "tcp_ms": 138.4,
+      "tcp_ms": 83.1,
       "proxy_ms": null,
-      "speed_mbps": 6.57,
-      "live_ms": 611.7,
+      "speed_mbps": 10.36,
+      "live_ms": 421.1,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -68,33 +68,9 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 98.26,
+      "score": 101.39,
       "errors": [],
-      "display_name": "🇬🇧 GB · #01 · 612ms · 7Mbps · Reality · RU-LTE·Aetris"
-    },
-    {
-      "source": "aetris_mobile_whitelist",
-      "node_id": "e852e69934f7",
-      "host": "151.242.31.178",
-      "port": 52014,
-      "security": "reality",
-      "transport": "tcp",
-      "original_name": "🇩🇪 AetrisVPN",
-      "country": "DE",
-      "tcp_ms": 148.1,
-      "proxy_ms": null,
-      "speed_mbps": 6.16,
-      "live_ms": 655.8,
-      "telegram_verified": true,
-      "services_verified": [
-        "Telegram",
-        "Instagram",
-        "WhatsApp",
-        "OpenAI"
-      ],
-      "score": 97.6,
-      "errors": [],
-      "display_name": "🇩🇪 DE · #02 · 656ms · 6Mbps · Reality · RU-LTE·Aetris"
+      "display_name": "🇬🇧 GB · #01 · 421ms · 10Mbps · Reality · RU-LTE·Aetris"
     },
     {
       "source": "aetris_mobile_whitelist",
@@ -103,12 +79,12 @@
       "port": 52014,
       "security": "reality",
       "transport": "tcp",
-      "original_name": "🇦🇷 AetrisVPN",
+      "original_name": "🇬🇧 AetrisVPN",
       "country": "GB",
-      "tcp_ms": 138.1,
+      "tcp_ms": 82.1,
       "proxy_ms": null,
-      "speed_mbps": 5.8,
-      "live_ms": 679.7,
+      "speed_mbps": 9.86,
+      "live_ms": 430.5,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -116,71 +92,23 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 97.2,
+      "score": 101.2,
       "errors": [],
-      "display_name": "🇬🇧 GB · #03 · 680ms · 6Mbps · Reality · RU-LTE·Aetris"
+      "display_name": "🇬🇧 GB · #02 · 430ms · 10Mbps · Reality · RU-LTE·Aetris"
     },
     {
       "source": "aetris_mobile_whitelist",
-      "node_id": "72386c2c760b",
-      "host": "186.241.190.7",
-      "port": 52014,
-      "security": "reality",
-      "transport": "tcp",
-      "original_name": "🇧🇷 AetrisVPN",
-      "country": "TJ",
-      "tcp_ms": 148.9,
-      "proxy_ms": null,
-      "speed_mbps": 5.65,
-      "live_ms": 701.1,
-      "telegram_verified": true,
-      "services_verified": [
-        "Telegram",
-        "Instagram",
-        "WhatsApp",
-        "OpenAI"
-      ],
-      "score": 96.89,
-      "errors": [],
-      "display_name": "🇹🇯 TJ · #04 · 701ms · 6Mbps · Reality · RU-LTE·Aetris"
-    },
-    {
-      "source": "aetris_mobile_whitelist",
-      "node_id": "8f6f6256267e",
-      "host": "158.173.198.16",
-      "port": 52014,
-      "security": "reality",
-      "transport": "tcp",
-      "original_name": "🇩🇪 AetrisVPN",
-      "country": "LU",
-      "tcp_ms": 146.9,
-      "proxy_ms": null,
-      "speed_mbps": 5.73,
-      "live_ms": 706.6,
-      "telegram_verified": true,
-      "services_verified": [
-        "Telegram",
-        "Instagram",
-        "WhatsApp",
-        "OpenAI"
-      ],
-      "score": 96.83,
-      "errors": [],
-      "display_name": "🇱🇺 LU · #05 · 707ms · 6Mbps · Reality · RU-LTE·Aetris"
-    },
-    {
-      "source": "aetris_mobile_whitelist",
-      "node_id": "de68a647dd48",
-      "host": "64.204.147.106",
+      "node_id": "6b1f298f18eb",
+      "host": "151.242.31.43",
       "port": 52014,
       "security": "reality",
       "transport": "tcp",
       "original_name": "🇩🇪 AetrisVPN",
       "country": "DE",
-      "tcp_ms": 145.4,
+      "tcp_ms": 92.5,
       "proxy_ms": null,
-      "speed_mbps": 5.83,
-      "live_ms": 722.5,
+      "speed_mbps": 9.14,
+      "live_ms": 440.3,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -188,23 +116,143 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 96.64,
+      "score": 100.97,
       "errors": [],
-      "display_name": "🇩🇪 DE · #06 · 722ms · 6Mbps · Reality · RU-LTE·Aetris"
+      "display_name": "🇩🇪 DE · #03 · 440ms · 9Mbps · Reality · RU-LTE·Aetris"
     },
     {
       "source": "aetris_mobile_whitelist",
-      "node_id": "7ccba51d1831",
-      "host": "82.153.62.115",
+      "node_id": "485ee3f066b2",
+      "host": "158.173.198.7",
+      "port": 52014,
+      "security": "reality",
+      "transport": "tcp",
+      "original_name": "🇳🇱 AetrisVPN",
+      "country": "LU",
+      "tcp_ms": 92.8,
+      "proxy_ms": null,
+      "speed_mbps": 8.89,
+      "live_ms": 456.7,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 100.72,
+      "errors": [],
+      "display_name": "🇱🇺 LU · #04 · 457ms · 9Mbps · Reality · RU-LTE·Aetris"
+    },
+    {
+      "source": "aetris_mobile_whitelist",
+      "node_id": "799be27bb8fd",
+      "host": "188.191.111.37",
+      "port": 52014,
+      "security": "reality",
+      "transport": "tcp",
+      "original_name": "🇧🇪 AetrisVPN",
+      "country": "GB",
+      "tcp_ms": 91.2,
+      "proxy_ms": null,
+      "speed_mbps": 9.06,
+      "live_ms": 470.2,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 100.56,
+      "errors": [],
+      "display_name": "🇬🇧 GB · #05 · 470ms · 9Mbps · Reality · RU-LTE·Aetris"
+    },
+    {
+      "source": "aetris_mobile_whitelist",
+      "node_id": "567956f640be",
+      "host": "188.191.111.47",
+      "port": 52014,
+      "security": "reality",
+      "transport": "tcp",
+      "original_name": "🇧🇪 AetrisVPN",
+      "country": "GB",
+      "tcp_ms": 88.4,
+      "proxy_ms": null,
+      "speed_mbps": 9.11,
+      "live_ms": 471.4,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 100.55,
+      "errors": [],
+      "display_name": "🇬🇧 GB · #06 · 471ms · 9Mbps · Reality · RU-LTE·Aetris"
+    },
+    {
+      "source": "aetris_mobile_whitelist",
+      "node_id": "d6afc8b0dcd7",
+      "host": "64.204.147.151",
+      "port": 52014,
+      "security": "reality",
+      "transport": "tcp",
+      "original_name": "🇩🇪 AetrisVPN",
+      "country": "DE",
+      "tcp_ms": 88.6,
+      "proxy_ms": null,
+      "speed_mbps": 9.25,
+      "live_ms": 481.0,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 100.44,
+      "errors": [],
+      "display_name": "🇩🇪 DE · #07 · 481ms · 9Mbps · Reality · RU-LTE·Aetris"
+    },
+    {
+      "source": "aetris_mobile_whitelist",
+      "node_id": "4c74b97c4635",
+      "host": "64.204.147.187",
+      "port": 52014,
+      "security": "reality",
+      "transport": "tcp",
+      "original_name": "🇩🇪 AetrisVPN",
+      "country": "DE",
+      "tcp_ms": 88.8,
+      "proxy_ms": null,
+      "speed_mbps": 9.19,
+      "live_ms": 480.9,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 100.44,
+      "errors": [],
+      "display_name": "🇩🇪 DE · #08 · 481ms · 9Mbps · Reality · RU-LTE·Aetris"
+    },
+    {
+      "source": "aetris_mobile_whitelist",
+      "node_id": "ae50640453e2",
+      "host": "82.153.62.188",
       "port": 52014,
       "security": "reality",
       "transport": "tcp",
       "original_name": "🇬🇧 AetrisVPN",
       "country": "GB",
-      "tcp_ms": 152.2,
+      "tcp_ms": 90.6,
       "proxy_ms": null,
-      "speed_mbps": 5.57,
-      "live_ms": 733.9,
+      "speed_mbps": 9.09,
+      "live_ms": 486.6,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -212,105 +260,9 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 96.43,
+      "score": 100.35,
       "errors": [],
-      "display_name": "🇬🇧 GB · #07 · 734ms · 6Mbps · Reality · RU-LTE·Aetris"
-    },
-    {
-      "source": "aetris_mobile_whitelist",
-      "node_id": "a3ad2f14f598",
-      "host": "38.109.228.61",
-      "port": 52014,
-      "security": "reality",
-      "transport": "tcp",
-      "original_name": "🇫🇷 AetrisVPN",
-      "country": "FR",
-      "tcp_ms": 152.6,
-      "proxy_ms": null,
-      "speed_mbps": 5.76,
-      "live_ms": 742.2,
-      "telegram_verified": true,
-      "services_verified": [
-        "Telegram",
-        "Instagram",
-        "WhatsApp",
-        "OpenAI"
-      ],
-      "score": 96.36,
-      "errors": [],
-      "display_name": "🇫🇷 FR · #08 · 742ms · 6Mbps · Reality · RU-LTE·Aetris"
-    },
-    {
-      "source": "aetris_mobile_whitelist",
-      "node_id": "24f7bf7319ea",
-      "host": "82.153.62.16",
-      "port": 52014,
-      "security": "reality",
-      "transport": "tcp",
-      "original_name": "🇬🇧 AetrisVPN",
-      "country": "GB",
-      "tcp_ms": 151.1,
-      "proxy_ms": null,
-      "speed_mbps": 5.62,
-      "live_ms": 747.5,
-      "telegram_verified": true,
-      "services_verified": [
-        "Telegram",
-        "Instagram",
-        "WhatsApp",
-        "OpenAI"
-      ],
-      "score": 96.26,
-      "errors": [],
-      "display_name": "🇬🇧 GB · #09 · 748ms · 6Mbps · Reality · RU-LTE·Aetris"
-    },
-    {
-      "source": "aetris_mobile_whitelist",
-      "node_id": "b4d0828212c9",
-      "host": "82.153.62.179",
-      "port": 52014,
-      "security": "reality",
-      "transport": "tcp",
-      "original_name": "🇬🇧 AetrisVPN",
-      "country": "GB",
-      "tcp_ms": 154.2,
-      "proxy_ms": null,
-      "speed_mbps": 5.5,
-      "live_ms": 745.7,
-      "telegram_verified": true,
-      "services_verified": [
-        "Telegram",
-        "Instagram",
-        "WhatsApp",
-        "OpenAI"
-      ],
-      "score": 96.26,
-      "errors": [],
-      "display_name": "🇬🇧 GB · #10 · 746ms · 6Mbps · Reality · RU-LTE·Aetris"
-    },
-    {
-      "source": "aetris_mobile_whitelist",
-      "node_id": "6706d104fa03",
-      "host": "82.153.62.170",
-      "port": 52014,
-      "security": "reality",
-      "transport": "tcp",
-      "original_name": "🇬🇧 AetrisVPN",
-      "country": "GB",
-      "tcp_ms": 150.5,
-      "proxy_ms": null,
-      "speed_mbps": 5.65,
-      "live_ms": 751.8,
-      "telegram_verified": true,
-      "services_verified": [
-        "Telegram",
-        "Instagram",
-        "WhatsApp",
-        "OpenAI"
-      ],
-      "score": 96.21,
-      "errors": [],
-      "display_name": "🇬🇧 GB · #11 · 752ms · 6Mbps · Reality · RU-LTE·Aetris"
+      "display_name": "🇬🇧 GB · #09 · 487ms · 9Mbps · Reality · RU-LTE·Aetris"
     },
     {
       "source": "aetris_mobile_whitelist",
@@ -321,10 +273,10 @@
       "transport": "tcp",
       "original_name": "🇬🇧 AetrisVPN",
       "country": "GB",
-      "tcp_ms": 151.1,
+      "tcp_ms": 91.6,
       "proxy_ms": null,
-      "speed_mbps": 5.6,
-      "live_ms": 753.3,
+      "speed_mbps": 9.02,
+      "live_ms": 498.9,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -332,23 +284,23 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 96.18,
+      "score": 100.17,
       "errors": [],
-      "display_name": "🇬🇧 GB · #12 · 753ms · 6Mbps · Reality · RU-LTE·Aetris"
+      "display_name": "🇬🇧 GB · #10 · 499ms · 9Mbps · Reality · RU-LTE·Aetris"
     },
     {
       "source": "aetris_mobile_whitelist",
-      "node_id": "40bee2537d9f",
-      "host": "172.99.189.133",
+      "node_id": "e36d5948b603",
+      "host": "64.204.147.133",
       "port": 52014,
       "security": "reality",
       "transport": "tcp",
       "original_name": "🇩🇪 AetrisVPN",
-      "country": "FR",
-      "tcp_ms": 152.0,
+      "country": "DE",
+      "tcp_ms": 92.4,
       "proxy_ms": null,
-      "speed_mbps": 5.85,
-      "live_ms": 766.8,
+      "speed_mbps": 9.54,
+      "live_ms": 509.5,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -356,33 +308,9 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 96.05,
+      "score": 100.1,
       "errors": [],
-      "display_name": "🇫🇷 FR · #13 · 767ms · 6Mbps · Reality · RU-LTE·Aetris"
-    },
-    {
-      "source": "aetris_mobile_whitelist",
-      "node_id": "3cab57d9cab5",
-      "host": "82.153.62.52",
-      "port": 52014,
-      "security": "reality",
-      "transport": "tcp",
-      "original_name": "🇬🇧 AetrisVPN",
-      "country": "GB",
-      "tcp_ms": 154.7,
-      "proxy_ms": null,
-      "speed_mbps": 5.61,
-      "live_ms": 771.9,
-      "telegram_verified": true,
-      "services_verified": [
-        "Telegram",
-        "Instagram",
-        "WhatsApp",
-        "OpenAI"
-      ],
-      "score": 95.93,
-      "errors": [],
-      "display_name": "🇬🇧 GB · #14 · 772ms · 6Mbps · Reality · RU-LTE·Aetris"
+      "display_name": "🇩🇪 DE · #11 · 510ms · 10Mbps · Reality · RU-LTE·Aetris"
     },
     {
       "source": "aetris_mobile_whitelist",
@@ -393,10 +321,10 @@
       "transport": "tcp",
       "original_name": "🇩🇪 AetrisVPN",
       "country": "FR",
-      "tcp_ms": 153.0,
+      "tcp_ms": 90.8,
       "proxy_ms": null,
-      "speed_mbps": 5.34,
-      "live_ms": 769.3,
+      "speed_mbps": 9.2,
+      "live_ms": 508.0,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -404,23 +332,23 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 95.91,
+      "score": 100.08,
       "errors": [],
-      "display_name": "🇫🇷 FR · #15 · 769ms · 5Mbps · Reality · RU-LTE·Aetris"
+      "display_name": "🇫🇷 FR · #12 · 508ms · 9Mbps · Reality · RU-LTE·Aetris"
     },
     {
-      "source": "igareck_mobile_regular",
-      "node_id": "46d8e24c8f7d",
-      "host": "93.177.115.52",
+      "source": "aetris_mobile_whitelist",
+      "node_id": "0d6c26b00a11",
+      "host": "151.242.31.160",
       "port": 52014,
       "security": "reality",
       "transport": "tcp",
-      "original_name": "🇪🇸 Spain, Valencia (Quatre Carreres) | [BL]",
-      "country": "ES",
-      "tcp_ms": 155.0,
+      "original_name": "🇩🇪 AetrisVPN",
+      "country": "DE",
+      "tcp_ms": 88.8,
       "proxy_ms": null,
-      "speed_mbps": 5.19,
-      "live_ms": 835.1,
+      "speed_mbps": 9.16,
+      "live_ms": 510.8,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -428,23 +356,23 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 91.0,
+      "score": 100.03,
       "errors": [],
-      "display_name": "🇪🇸 ES · #16 · 835ms · 5Mbps · Reality · RU-Mobile·Regular"
+      "display_name": "🇩🇪 DE · #13 · 511ms · 9Mbps · Reality · RU-LTE·Aetris"
     },
     {
-      "source": "igareck_mobile_regular",
-      "node_id": "772ae64bfd0f",
-      "host": "202.50.253.7",
+      "source": "aetris_mobile_whitelist",
+      "node_id": "7c3d3c8cafa1",
+      "host": "87.83.1.34",
       "port": 52014,
       "security": "reality",
       "transport": "tcp",
-      "original_name": "🇮🇹 Italy, Milan | [BL]",
-      "country": "IT",
-      "tcp_ms": 166.7,
+      "original_name": "🇬🇧 AetrisVPN",
+      "country": "GB",
+      "tcp_ms": 87.2,
       "proxy_ms": null,
-      "speed_mbps": 4.94,
-      "live_ms": 836.7,
+      "speed_mbps": 9.33,
+      "live_ms": 522.3,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -452,23 +380,23 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 90.91,
+      "score": 99.9,
       "errors": [],
-      "display_name": "🇮🇹 IT · #17 · 837ms · 5Mbps · Reality · RU-Mobile·Regular"
+      "display_name": "🇬🇧 GB · #14 · 522ms · 9Mbps · Reality · RU-LTE·Aetris"
     },
     {
-      "source": "igareck_mobile_regular",
-      "node_id": "2af7471f696e",
-      "host": "93.177.115.97",
+      "source": "aetris_mobile_whitelist",
+      "node_id": "3f8fcd8016e4",
+      "host": "87.82.61.34",
       "port": 52014,
       "security": "reality",
       "transport": "tcp",
-      "original_name": "🇪🇸 Spain, Valencia (Quatre Carreres) | [BL]",
-      "country": "ES",
-      "tcp_ms": 153.1,
+      "original_name": "🇬🇧 AetrisVPN",
+      "country": "GB",
+      "tcp_ms": 83.3,
       "proxy_ms": null,
-      "speed_mbps": 5.11,
-      "live_ms": 855.9,
+      "speed_mbps": 10.04,
+      "live_ms": 562.0,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -476,23 +404,23 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 90.7,
+      "score": 99.47,
       "errors": [],
-      "display_name": "🇪🇸 ES · #18 · 856ms · 5Mbps · Reality · RU-Mobile·Regular"
+      "display_name": "🇬🇧 GB · #15 · 562ms · 10Mbps · Reality · RU-LTE·Aetris"
     },
     {
       "source": "igareck_mobile_regular",
-      "node_id": "93ee9d71e71b",
-      "host": "93.177.115.34",
+      "node_id": "63f455a7d15b",
+      "host": "68.67.199.25",
       "port": 52014,
       "security": "reality",
       "transport": "tcp",
-      "original_name": "🇪🇸 Spain, Valencia (Quatre Carreres) | [BL]",
-      "country": "ES",
-      "tcp_ms": 160.3,
+      "original_name": "🇺🇸 United States, Los Angeles | [BL]",
+      "country": "US",
+      "tcp_ms": 32.5,
       "proxy_ms": null,
-      "speed_mbps": 4.95,
-      "live_ms": 1680.2,
+      "speed_mbps": 8.1,
+      "live_ms": 613.7,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -500,23 +428,119 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 79.67,
+      "score": 94.5,
       "errors": [],
-      "display_name": "🇪🇸 ES · #19 · 1680ms · 5Mbps · Reality · RU-Mobile·Regular"
+      "display_name": "🇺🇸 US · #16 · 614ms · 8Mbps · Reality · RU-Mobile·Regular"
     },
     {
       "source": "igareck_mobile_regular",
-      "node_id": "53deecb401da",
+      "node_id": "bfb0e07f45ea",
+      "host": "162.159.138.35",
+      "port": 443,
+      "security": "tls",
+      "transport": "ws",
+      "original_name": "🇺🇸 United States, Newark (Central Business District) | [BL]",
+      "country": "CA",
+      "tcp_ms": 6.0,
+      "proxy_ms": null,
+      "speed_mbps": 6.81,
+      "live_ms": 829.0,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 86.41,
+      "errors": [],
+      "display_name": "🇨🇦 CA · #17 · 829ms · 7Mbps · TLS · RU-Mobile·Regular"
+    },
+    {
+      "source": "igareck_mobile_regular",
+      "node_id": "a313954387c5",
+      "host": "18.66.102.11",
+      "port": 443,
+      "security": "tls",
+      "transport": "ws",
+      "original_name": "🌐 Anycast-IP | 🇦🇺 | [BL]",
+      "country": "DE",
+      "tcp_ms": 91.4,
+      "proxy_ms": null,
+      "speed_mbps": 4.19,
+      "live_ms": 1415.9,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 78.0,
+      "errors": [],
+      "display_name": "🇩🇪 DE · #18 · 1416ms · 4Mbps · TLS · RU-Mobile·Regular"
+    },
+    {
+      "source": "igareck_mobile_regular",
+      "node_id": "a0f74e61cbbe",
+      "host": "68.67.199.34",
+      "port": 52014,
+      "security": "reality",
+      "transport": "tcp",
+      "original_name": "🇺🇸 United States, Los Angeles | [BL]",
+      "country": "US",
+      "tcp_ms": 31.7,
+      "proxy_ms": null,
+      "speed_mbps": 8.09,
+      "live_ms": 1952.3,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 76.65,
+      "errors": [],
+      "display_name": "🇺🇸 US · #19 · 1952ms · 8Mbps · Reality · RU-Mobile·Regular"
+    },
+    {
+      "source": "igareck_mobile_regular",
+      "node_id": "0d8b46e5ec5f",
+      "host": "104.17.40.9",
+      "port": 8443,
+      "security": "tls",
+      "transport": "ws",
+      "original_name": "🇺🇸 United States, Newark (Central Business District) | [BL]",
+      "country": "US",
+      "tcp_ms": 8.2,
+      "proxy_ms": null,
+      "speed_mbps": 6.73,
+      "live_ms": 1948.3,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 71.47,
+      "errors": [],
+      "display_name": "🇺🇸 US · #20 · 1948ms · 7Mbps · TLS · RU-Mobile·Regular"
+    },
+    {
+      "source": "igareck_mobile_regular",
+      "node_id": "cee7401a0c66",
       "host": "55661dt.nl9.hopnode.icu",
       "port": 443,
       "security": "reality",
       "transport": "tcp",
       "original_name": "🇸🇬 Singapore, Singapore | [BL]",
       "country": "SE",
-      "tcp_ms": 316.9,
+      "tcp_ms": 278.9,
       "proxy_ms": null,
-      "speed_mbps": 1.5,
-      "live_ms": 5654.1,
+      "speed_mbps": 8.04,
+      "live_ms": 5102.2,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -524,23 +548,23 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 60.82,
+      "score": 62.68,
       "errors": [],
-      "display_name": "🇸🇪 SE · #20 · 5654ms · 2Mbps · Reality · RU-Mobile·Regular"
+      "display_name": "🇸🇪 SE · #21 · 5102ms · 8Mbps · Reality · RU-Mobile·Regular"
     },
     {
       "source": "igareck_mobile_regular",
-      "node_id": "db84be183597",
-      "host": "162.159.152.118",
-      "port": 2083,
-      "security": "tls",
-      "transport": "ws",
-      "original_name": "🇩🇪 Germany, Falkenstein | 🌐 | [BL]",
-      "country": "CA",
-      "tcp_ms": 5.8,
+      "node_id": "3df167dd4dc7",
+      "host": "55661dt.nl26.hopnode.icu",
+      "port": 443,
+      "security": "reality",
+      "transport": "tcp",
+      "original_name": "🇸🇬 Singapore, Singapore | [BL]",
+      "country": "SE",
+      "tcp_ms": 278.6,
       "proxy_ms": null,
-      "speed_mbps": 1.53,
-      "live_ms": 4260.8,
+      "speed_mbps": 7.79,
+      "live_ms": 4911.3,
       "telegram_verified": true,
       "services_verified": [
         "Telegram",
@@ -548,9 +572,33 @@
         "WhatsApp",
         "OpenAI"
       ],
-      "score": 55.84,
+      "score": 62.64,
       "errors": [],
-      "display_name": "🇨🇦 CA · #21 · 4261ms · 2Mbps · TLS · RU-Mobile·Regular"
+      "display_name": "🇸🇪 SE · #22 · 4911ms · 8Mbps · Reality · RU-Mobile·Regular"
+    },
+    {
+      "source": "igareck_mobile_regular",
+      "node_id": "8fbb55016d88",
+      "host": "172.67.159.162",
+      "port": 443,
+      "security": "tls",
+      "transport": "ws",
+      "original_name": "🇱🇺 Luxembourg, Bissen | [BL]",
+      "country": "US",
+      "tcp_ms": 7.1,
+      "proxy_ms": null,
+      "speed_mbps": 1.64,
+      "live_ms": 3630.3,
+      "telegram_verified": true,
+      "services_verified": [
+        "Telegram",
+        "Instagram",
+        "WhatsApp",
+        "OpenAI"
+      ],
+      "score": 55.9,
+      "errors": [],
+      "display_name": "🇺🇸 US · #23 · 3630ms · 2Mbps · TLS · RU-Mobile·Regular"
     }
   ]
 }
